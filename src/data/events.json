@@ -52,6 +52,19 @@
     ]
   },
   {
+    "id": "island-12",
+    "name": "It's a Family Affair - Runaway Bride...The Wedding Games Event",
+    "type": "Fete",
+    "date": "2027-01-01",
+    "startTime": "6:00pm - 10:00pm",
+    "location": "SIDELINE SIPS - CENTRE OF EXCELLENCE",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/Its-A-Family-Affair",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
     "id": "island-11",
     "name": "Soca1st",
     "type": "Fete",
@@ -65,7 +78,7 @@
     ]
   },
   {
-    "id": "island-14",
+    "id": "island-15",
     "name": "Bishop’s Food Inclusive Cooler Fete",
     "type": "Cooler Fete",
     "date": "2027-01-02",
@@ -78,7 +91,7 @@
     ]
   },
   {
-    "id": "island-12",
+    "id": "island-13",
     "name": "DEBUT",
     "type": "Fete",
     "date": "2027-01-02",
@@ -91,7 +104,20 @@
     ]
   },
   {
-    "id": "island-13",
+    "id": "island-16",
+    "name": "SJC POS Class of 2016 Reunion",
+    "type": "Fete",
+    "date": "2027-01-02",
+    "startTime": "5:00pm - 9:00pm",
+    "location": "Rock Back On The Bay",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/SJCPOS2016",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-14",
     "name": "TIDE",
     "type": "Fete",
     "date": "2027-01-02",
@@ -104,7 +130,7 @@
     ]
   },
   {
-    "id": "island-18",
+    "id": "island-21",
     "name": "CIAO - Hello Carnival Bikini Breakfast Cooler Cruise",
     "type": "Boat Cruise",
     "date": "2027-01-03",
@@ -117,7 +143,7 @@
     ]
   },
   {
-    "id": "island-20",
+    "id": "island-22",
     "name": "FIORÈ - Garden of Desire",
     "type": "Fete",
     "date": "2027-01-03",
@@ -130,7 +156,7 @@
     ]
   },
   {
-    "id": "island-17",
+    "id": "island-20",
     "name": "French Toast Breakfast Experience",
     "type": "Breakfast Fete",
     "date": "2027-01-03",
@@ -143,20 +169,7 @@
     ]
   },
   {
-    "id": "island-19",
-    "name": "Hello Carnival : The Rooftop Experience",
-    "type": "Fete",
-    "date": "2027-01-03",
-    "startTime": "3:00pm - 8:00pm",
-    "location": "Port of Spain",
-    "region": "North",
-    "ticketUrl": "https://islandetickets.com/event/Hello-carnival-2027",
-    "tags": [
-      "islandetickets"
-    ]
-  },
-  {
-    "id": "island-15",
+    "id": "island-17",
     "name": "JOUVERT ON THE LAND - BLANC",
     "type": "J'ouvert",
     "date": "2027-01-03",
@@ -169,7 +182,7 @@
     ]
   },
   {
-    "id": "island-16",
+    "id": "island-19",
     "name": "So Sweet Brunch",
     "type": "Breakfast Fete",
     "date": "2027-01-03",
@@ -182,7 +195,7 @@
     ]
   },
   {
-    "id": "island-21",
+    "id": "island-23",
     "name": "Soka in Moka - Enchanted",
     "type": "Fete",
     "date": "2027-01-03",
@@ -195,7 +208,20 @@
     ]
   },
   {
-    "id": "island-23",
+    "id": "island-18",
+    "name": "The Coffee Run - Chaguaramas",
+    "type": "Fete",
+    "date": "2027-01-03",
+    "startTime": "5:00am - 10:00am",
+    "location": "West Side Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/thecoffeerunwestside",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-26",
     "name": "Pour Decisions - Overboard",
     "type": "Fete",
     "date": "2027-01-08",
@@ -208,7 +234,20 @@
     ]
   },
   {
-    "id": "island-22",
+    "id": "island-24",
+    "name": "ReCharg",
+    "type": "Fete",
+    "date": "2027-01-08",
+    "startTime": "7:30pm - 11:59pm",
+    "location": "Ocean Pelican",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Recharg",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-25",
     "name": "St. Andrew’s Schooler Fete 5",
     "type": "Fete",
     "date": "2027-01-08",
@@ -221,20 +260,7 @@
     ]
   },
   {
-    "id": "island-25",
-    "name": "BURROKEETS CULTURAL FOUNDATION AND MC SHINE 001 RECORDS PRESENTS 5TH FAMILY AND FUN DAY AND KARAOKE COMPETITION JAN 9TH 2027",
-    "type": "Fete",
-    "date": "2027-01-09",
-    "startTime": "3:00pm - 12:00am",
-    "location": "BELMONT COMMUNITY CENTRE",
-    "region": "North",
-    "ticketUrl": "https://islandetickets.com/event/281347",
-    "tags": [
-      "islandetickets"
-    ]
-  },
-  {
-    "id": "island-29",
+    "id": "island-31",
     "name": "Blue Sky-Blume 2027",
     "type": "Fete",
     "date": "2027-01-09",
@@ -247,7 +273,7 @@
     ]
   },
   {
-    "id": "island-30",
+    "id": "island-32",
     "name": "LinkUp N Fete (Tranquillity fete)",
     "type": "Fete",
     "date": "2027-01-09",
@@ -260,7 +286,7 @@
     ]
   },
   {
-    "id": "island-28",
+    "id": "island-30",
     "name": "Phoenix the Festival 2027",
     "type": "Fete",
     "date": "2027-01-09",
@@ -273,7 +299,7 @@
     ]
   },
   {
-    "id": "island-26",
+    "id": "island-28",
     "name": "Solèy The Secret Garden",
     "type": "Fete",
     "date": "2027-01-09",
@@ -286,7 +312,7 @@
     ]
   },
   {
-    "id": "island-27",
+    "id": "island-29",
     "name": "Sunset Soirée",
     "type": "Fete",
     "date": "2027-01-09",
@@ -299,7 +325,7 @@
     ]
   },
   {
-    "id": "island-24",
+    "id": "island-27",
     "name": "The First Pump",
     "type": "Fete",
     "date": "2027-01-09",
@@ -312,7 +338,7 @@
     ]
   },
   {
-    "id": "island-31",
+    "id": "island-33",
     "name": "UNDERCOVER 2027",
     "type": "Fete",
     "date": "2027-01-09",
@@ -325,7 +351,7 @@
     ]
   },
   {
-    "id": "island-32",
+    "id": "island-34",
     "name": "BEAUCOUP BACCHANAL BREAKFAST ’27",
     "type": "Breakfast Fete",
     "date": "2027-01-10",
@@ -338,7 +364,20 @@
     ]
   },
   {
-    "id": "island-33",
+    "id": "island-37",
+    "name": "CARNIMAS 2027",
+    "type": "Fete",
+    "date": "2027-01-10",
+    "startTime": "3:00pm - 7:00pm",
+    "location": "Harbour Master",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-35",
     "name": "KIDIVAL 2027 – KIDS FETE",
     "type": "Fete",
     "date": "2027-01-10",
@@ -351,7 +390,7 @@
     ]
   },
   {
-    "id": "island-35",
+    "id": "island-38",
     "name": "Mical Teja | MAS The Festival",
     "type": "Fete",
     "date": "2027-01-10",
@@ -364,7 +403,7 @@
     ]
   },
   {
-    "id": "island-34",
+    "id": "island-36",
     "name": "Sunset The Golden Hour",
     "type": "Fete",
     "date": "2027-01-10",
@@ -377,7 +416,7 @@
     ]
   },
   {
-    "id": "island-38",
+    "id": "island-42",
     "name": "B-YACHT Carnival Cooler Cruise 2027",
     "type": "Boat Cruise",
     "date": "2027-01-15",
@@ -390,7 +429,7 @@
     ]
   },
   {
-    "id": "island-37",
+    "id": "island-41",
     "name": "FREEdom Carnival: Is We Fete",
     "type": "Fete",
     "date": "2027-01-15",
@@ -403,13 +442,13 @@
     ]
   },
   {
-    "id": "island-36",
+    "id": "island-40",
     "name": "Ladies First Carnival 2027: The Fairytale",
     "type": "Fete",
     "date": "2027-01-15",
     "startTime": "9:00pm - 4:00am",
-    "location": "TBA",
-    "region": "North",
+    "location": "5 Islands Courtyard, Chaguaramas",
+    "region": "West",
     "ticketUrl": "https://islandetickets.com/event/lfc",
     "tags": [
       "islandetickets"
@@ -417,6 +456,32 @@
   },
   {
     "id": "island-39",
+    "name": "Mayhem On The Seas ft. Snakey, Lil Kerry & More",
+    "type": "Fete",
+    "date": "2027-01-15",
+    "startTime": "7:00pm - 11:00pm",
+    "location": "Harbour Master",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Mayhem-on-the-seas",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-44",
+    "name": "868 Wrestling Academy: Open House Experience - Day 1",
+    "type": "Fete",
+    "date": "2027-01-16",
+    "startTime": "3:00pm - 5:00pm",
+    "location": "7 Marcus Tewari Drive, Longdenville, Chaguanas",
+    "region": "Central",
+    "ticketUrl": "https://islandetickets.com/event/868-wa-open-house-day1",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-43",
     "name": "Rum and Music | Cruizin Down D Islands 27",
     "type": "Fete",
     "date": "2027-01-16",
@@ -424,6 +489,19 @@
     "location": "Trinidad and Tobago",
     "region": "North",
     "ticketUrl": "https://islandetickets.com/event/ddi2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-45",
+    "name": "Tiny J'Ouvert 2027",
+    "type": "J'ouvert",
+    "date": "2027-01-16",
+    "startTime": "3:30pm - 6:30pm",
+    "location": "Riverside Park",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/HCxTW2",
     "tags": [
       "islandetickets"
     ]
@@ -442,7 +520,20 @@
     ]
   },
   {
-    "id": "island-43",
+    "id": "island-48",
+    "name": "868 Wrestling Academy: Open House Experience - Day 2",
+    "type": "Fete",
+    "date": "2027-01-17",
+    "startTime": "12:00pm - 2:00pm",
+    "location": "7 Marcus Tewari Drive, Longdenville, Chaguanas",
+    "region": "Central",
+    "ticketUrl": "https://islandetickets.com/event/868-wa-open-house-day2",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-50",
     "name": "A CLASS ' NEON CARNIVAL",
     "type": "Fete",
     "date": "2027-01-17",
@@ -455,7 +546,7 @@
     ]
   },
   {
-    "id": "island-44",
+    "id": "island-51",
     "name": "GBM Nutron │ Sol of Soca",
     "type": "Fete",
     "date": "2027-01-17",
@@ -468,7 +559,7 @@
     ]
   },
   {
-    "id": "island-41",
+    "id": "island-47",
     "name": "Hot Sun & Soca",
     "type": "Fete",
     "date": "2027-01-17",
@@ -481,7 +572,7 @@
     ]
   },
   {
-    "id": "island-40",
+    "id": "island-46",
     "name": "North Coast Paradise Tour",
     "type": "Fete",
     "date": "2027-01-17",
@@ -507,7 +598,7 @@
     ]
   },
   {
-    "id": "island-42",
+    "id": "island-49",
     "name": "You, Me + Soca - Shades of Sunset (Cooler Cruise)",
     "type": "Boat Cruise",
     "date": "2027-01-17",
@@ -520,7 +611,20 @@
     ]
   },
   {
-    "id": "island-45",
+    "id": "island-52",
+    "name": "REAL AUTHENTIC ENERGY - THE MECCA",
+    "type": "Fete",
+    "date": "2027-01-21",
+    "startTime": "9:00pm - 3:00am",
+    "location": "Woodford Cafe",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/RealAuthenticEnergyTT",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-53",
     "name": "Carnival Pop Up - Night Market Edition",
     "type": "Fete",
     "date": "2027-01-22",
@@ -533,7 +637,7 @@
     ]
   },
   {
-    "id": "island-46",
+    "id": "island-54",
     "name": "FETEYARD 2027",
     "type": "Fete",
     "date": "2027-01-22",
@@ -546,7 +650,7 @@
     ]
   },
   {
-    "id": "island-52",
+    "id": "island-62",
     "name": "Buss Ah Wine - Soca N Steam Fete",
     "type": "Fete",
     "date": "2027-01-23",
@@ -559,7 +663,7 @@
     ]
   },
   {
-    "id": "island-49",
+    "id": "island-58",
     "name": "FETE GALA V ALL INCLUSIVE",
     "type": "All-Inclusive",
     "date": "2027-01-23",
@@ -572,7 +676,20 @@
     ]
   },
   {
-    "id": "island-51",
+    "id": "island-60",
+    "name": "Fete Lovers Street 2027",
+    "type": "Fete",
+    "date": "2027-01-23",
+    "startTime": "8:00pm - 2:00am",
+    "location": "Festival Plaza, Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/FeteLovers2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-61",
     "name": "Good Vibes Crew: Carnival Cooler Fete",
     "type": "Cooler Fete",
     "date": "2027-01-23",
@@ -585,7 +702,20 @@
     ]
   },
   {
-    "id": "island-50",
+    "id": "island-55",
+    "name": "Paramin Paradise Tour",
+    "type": "Fete",
+    "date": "2027-01-23",
+    "startTime": "9:00am - 2:30pm",
+    "location": "Paramin, Trinidad",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/ParaminParadiseTour",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-59",
     "name": "QRC Fete Royal 2027: Ascendance",
     "type": "Fete",
     "date": "2027-01-23",
@@ -598,7 +728,7 @@
     ]
   },
   {
-    "id": "island-48",
+    "id": "island-57",
     "name": "SOLSET- Enter the Eclipse 2027",
     "type": "Fete",
     "date": "2027-01-23",
@@ -611,7 +741,7 @@
     ]
   },
   {
-    "id": "island-47",
+    "id": "island-56",
     "name": "TRINI SOCA CRUISE",
     "type": "Boat Cruise",
     "date": "2027-01-23",
@@ -624,7 +754,7 @@
     ]
   },
   {
-    "id": "island-54",
+    "id": "island-64",
     "name": "IATF \"The Declaration of Peace\" Jouvert Party",
     "type": "J'ouvert",
     "date": "2027-01-24",
@@ -637,7 +767,7 @@
     ]
   },
   {
-    "id": "island-57",
+    "id": "island-67",
     "name": "Kids Carnival Kingdom - Camp Carnival",
     "type": "Fete",
     "date": "2027-01-24",
@@ -650,7 +780,7 @@
     ]
   },
   {
-    "id": "island-55",
+    "id": "island-65",
     "name": "New Dawn - Secret Garden",
     "type": "Fete",
     "date": "2027-01-24",
@@ -663,7 +793,7 @@
     ]
   },
   {
-    "id": "island-56",
+    "id": "island-66",
     "name": "RAZE Breakfast Party",
     "type": "Breakfast Fete",
     "date": "2027-01-24",
@@ -676,7 +806,7 @@
     ]
   },
   {
-    "id": "island-58",
+    "id": "island-68",
     "name": "Savannah Party - Medium & Large Conventional Band Semi-Finals: National Panorama 2027",
     "type": "Fete",
     "date": "2027-01-24",
@@ -689,7 +819,7 @@
     ]
   },
   {
-    "id": "island-53",
+    "id": "island-63",
     "name": "Untamed Jouvert Carnival",
     "type": "J'ouvert",
     "date": "2027-01-24",
@@ -702,7 +832,33 @@
     ]
   },
   {
-    "id": "island-59",
+    "id": "island-69",
+    "name": "STRIPPED - INFLUENCES",
+    "type": "Fete",
+    "date": "2027-01-26",
+    "startTime": "7:00pm - 11:00pm",
+    "location": "Queens Hall",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Strippedtj",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-70",
+    "name": "Foreign Currency",
+    "type": "Fete",
+    "date": "2027-01-27",
+    "startTime": "8:00pm - 1:30am",
+    "location": "Woodford Cafe",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/foreigncurrency2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-71",
     "name": "CHILL 2027 - COOLER FETE",
     "type": "Cooler Fete",
     "date": "2027-01-29",
@@ -715,12 +871,12 @@
     ]
   },
   {
-    "id": "island-60",
+    "id": "island-72",
     "name": "EMBRACE CARNIVAL",
     "type": "Fete",
     "date": "2027-01-29",
     "startTime": "8:00pm - 1:00am",
-    "location": "ROOF TOP POS",
+    "location": "Arazzi Restaurant & Lounge",
     "region": "North",
     "ticketUrl": "https://islandetickets.com/event/EMBRACECARNIVAL",
     "tags": [
@@ -728,7 +884,20 @@
     ]
   },
   {
-    "id": "island-66",
+    "id": "island-73",
+    "name": "ULTRA FETE",
+    "type": "Fete",
+    "date": "2027-01-29",
+    "startTime": "8:00pm - 2:00am",
+    "location": "Block 7 Playfield, Palmiste",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/ULTRAFETE1",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-80",
     "name": "Afterglow 2027",
     "type": "Fete",
     "date": "2027-01-30",
@@ -754,7 +923,20 @@
     ]
   },
   {
-    "id": "island-67",
+    "id": "island-75",
+    "name": "Colours Riot - Ultimate Youth Carnival J'ouvert Experience",
+    "type": "J'ouvert",
+    "date": "2027-01-30",
+    "startTime": "5:00am - 10:00am",
+    "location": "Diego Martin Central Secondary School Compound",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/ColoursRiotNBADiegoSecAlumni",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-81",
     "name": "Jus FriendZs The Ultimate House Cooler Party 14th Edition",
     "type": "Cooler Fete",
     "date": "2027-01-30",
@@ -767,7 +949,7 @@
     ]
   },
   {
-    "id": "island-64",
+    "id": "island-78",
     "name": "Palmiste All Inclusive - Secrets of Marrakech",
     "type": "All-Inclusive",
     "date": "2027-01-30",
@@ -780,7 +962,7 @@
     ]
   },
   {
-    "id": "island-62",
+    "id": "island-76",
     "name": "Rep Yuh Band “Flag Party”",
     "type": "Fete",
     "date": "2027-01-30",
@@ -793,7 +975,7 @@
     ]
   },
   {
-    "id": "island-61",
+    "id": "island-74",
     "name": "STINK + DUTTY Trinidad 2027",
     "type": "Cooler Fete",
     "date": "2027-01-30",
@@ -806,7 +988,7 @@
     ]
   },
   {
-    "id": "island-65",
+    "id": "island-79",
     "name": "Soca Village-Welcome to the Music Farm",
     "type": "Fete",
     "date": "2027-01-30",
@@ -819,7 +1001,7 @@
     ]
   },
   {
-    "id": "island-63",
+    "id": "island-77",
     "name": "Til We Tipsy",
     "type": "Fete",
     "date": "2027-01-30",
@@ -832,7 +1014,7 @@
     ]
   },
   {
-    "id": "island-69",
+    "id": "island-83",
     "name": "Addiction: The Premium All Inclusive Breakfast Party",
     "type": "Breakfast Fete",
     "date": "2027-01-31",
@@ -845,7 +1027,7 @@
     ]
   },
   {
-    "id": "island-70",
+    "id": "island-84",
     "name": "BREAKFETE: In Full Bloom",
     "type": "Fete",
     "date": "2027-01-31",
@@ -858,7 +1040,7 @@
     ]
   },
   {
-    "id": "island-79",
+    "id": "island-93",
     "name": "Blossom || Nella Love Luxury Lounge",
     "type": "Fete",
     "date": "2027-01-31",
@@ -871,7 +1053,7 @@
     ]
   },
   {
-    "id": "island-78",
+    "id": "island-92",
     "name": "Blossom “V” Paris || Luxury Inclusive",
     "type": "All-Inclusive",
     "date": "2027-01-31",
@@ -884,7 +1066,7 @@
     ]
   },
   {
-    "id": "island-71",
+    "id": "island-85",
     "name": "Brunch Extravaganza",
     "type": "Breakfast Fete",
     "date": "2027-01-31",
@@ -897,7 +1079,7 @@
     ]
   },
   {
-    "id": "island-75",
+    "id": "island-89",
     "name": "Carnival RaftUp",
     "type": "Boat Cruise",
     "date": "2027-01-31",
@@ -923,7 +1105,7 @@
     ]
   },
   {
-    "id": "island-82",
+    "id": "island-97",
     "name": "EDAY",
     "type": "Fete",
     "date": "2027-01-31",
@@ -936,7 +1118,7 @@
     ]
   },
   {
-    "id": "island-81",
+    "id": "island-96",
     "name": "FOUNDATION FETE ANNUAL COOLER PARTY",
     "type": "Cooler Fete",
     "date": "2027-01-31",
@@ -949,7 +1131,7 @@
     ]
   },
   {
-    "id": "island-72",
+    "id": "island-86",
     "name": "LAVA ON WATER",
     "type": "Fete",
     "date": "2027-01-31",
@@ -962,7 +1144,7 @@
     ]
   },
   {
-    "id": "island-77",
+    "id": "island-91",
     "name": "LYRIKAL LIVE: THE DAY FETE",
     "type": "Fete",
     "date": "2027-01-31",
@@ -975,7 +1157,7 @@
     ]
   },
   {
-    "id": "island-80",
+    "id": "island-95",
     "name": "Lavish All Inclusive 2027",
     "type": "All-Inclusive",
     "date": "2027-01-31",
@@ -988,7 +1170,7 @@
     ]
   },
   {
-    "id": "island-83",
+    "id": "island-98",
     "name": "Medium Conventional Band FINALS - National Panorama 2027",
     "type": "Fete",
     "date": "2027-01-31",
@@ -1001,7 +1183,7 @@
     ]
   },
   {
-    "id": "island-74",
+    "id": "island-88",
     "name": "People With Class '27 - The New Eden",
     "type": "Fete",
     "date": "2027-01-31",
@@ -1014,7 +1196,7 @@
     ]
   },
   {
-    "id": "island-68",
+    "id": "island-82",
     "name": "RISE - Nasty Jouvert",
     "type": "J'ouvert",
     "date": "2027-01-31",
@@ -1027,7 +1209,20 @@
     ]
   },
   {
-    "id": "island-73",
+    "id": "island-94",
+    "name": "Sunset Brunch 2027",
+    "type": "Breakfast Fete",
+    "date": "2027-01-31",
+    "startTime": "4:00pm - 10:00pm",
+    "location": "Jamboree Park, North Valsayn",
+    "region": "East",
+    "ticketUrl": "https://islandetickets.com/event/SunsetBrunch2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-87",
     "name": "VYBE - The Butterfly Effect",
     "type": "Fete",
     "date": "2027-01-31",
@@ -1040,7 +1235,7 @@
     ]
   },
   {
-    "id": "island-76",
+    "id": "island-90",
     "name": "Wet & Wild - Space Jam",
     "type": "Fete",
     "date": "2027-01-31",
@@ -1053,7 +1248,7 @@
     ]
   },
   {
-    "id": "island-85",
+    "id": "island-100",
     "name": "MOKSHA",
     "type": "Fete",
     "date": "2027-02-01",
@@ -1066,7 +1261,7 @@
     ]
   },
   {
-    "id": "island-84",
+    "id": "island-99",
     "name": "RED LIGHT DISTRICT - A Secret Garden Event",
     "type": "Fete",
     "date": "2027-02-01",
@@ -1079,7 +1274,7 @@
     ]
   },
   {
-    "id": "island-90",
+    "id": "island-106",
     "name": "HOUSE OF VALEVIBE COOLER-2027",
     "type": "Cooler Fete",
     "date": "2027-02-02",
@@ -1092,7 +1287,7 @@
     ]
   },
   {
-    "id": "island-91",
+    "id": "island-107",
     "name": "Jabaholic Trinidad",
     "type": "Fete",
     "date": "2027-02-02",
@@ -1105,7 +1300,7 @@
     ]
   },
   {
-    "id": "island-87",
+    "id": "island-102",
     "name": "Jokers Wild Tropical Cooler Cruise",
     "type": "Boat Cruise",
     "date": "2027-02-02",
@@ -1118,7 +1313,7 @@
     ]
   },
   {
-    "id": "island-88",
+    "id": "island-103",
     "name": "K-Paya Cooler Cruise",
     "type": "Boat Cruise",
     "date": "2027-02-02",
@@ -1131,7 +1326,20 @@
     ]
   },
   {
-    "id": "island-86",
+    "id": "island-104",
+    "name": "Pon De Grass 2027 - The Backyard Jam & Grill",
+    "type": "Fete",
+    "date": "2027-02-02",
+    "startTime": "4:00pm - 11:00pm",
+    "location": "Serpentine Place",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/pondegrass27",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-101",
     "name": "Pree Dawn 2027",
     "type": "Fete",
     "date": "2027-02-02",
@@ -1144,7 +1352,7 @@
     ]
   },
   {
-    "id": "island-89",
+    "id": "island-105",
     "name": "SHHH TRINIDAD",
     "type": "Fete",
     "date": "2027-02-02",
@@ -1157,7 +1365,7 @@
     ]
   },
   {
-    "id": "island-98",
+    "id": "island-114",
     "name": "ALOHA: Barbies N Baddies",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1170,7 +1378,7 @@
     ]
   },
   {
-    "id": "island-93",
+    "id": "island-109",
     "name": "ASSUME CARNIVAL COOLER CRUISE 'RUM EDITION'",
     "type": "Boat Cruise",
     "date": "2027-02-03",
@@ -1183,20 +1391,7 @@
     ]
   },
   {
-    "id": "island-97",
-    "name": "COMBO TICKETS - DUCK WORK TRINIDAD: CARNIVAL 2027",
-    "type": "Fete",
-    "date": "2027-02-03",
-    "startTime": "2:00pm - 10:00pm",
-    "location": "Port-of-Spain",
-    "region": "North",
-    "ticketUrl": "https://islandetickets.com/event/DUCK-WORK-2027-COMBO",
-    "tags": [
-      "islandetickets"
-    ]
-  },
-  {
-    "id": "island-103",
+    "id": "island-121",
     "name": "CROSS ROADS 2027",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1209,7 +1404,7 @@
     ]
   },
   {
-    "id": "island-95",
+    "id": "island-111",
     "name": "Citrus Trinidad Carnival 2027 | PREMIUM ALL INCLUSIVE TROPICAL EXPERIENCE",
     "type": "All-Inclusive",
     "date": "2027-02-03",
@@ -1222,7 +1417,7 @@
     ]
   },
   {
-    "id": "island-101",
+    "id": "island-119",
     "name": "DJ JEL - Jus'so Fete 2027 - The Night Market",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1235,7 +1430,46 @@
     ]
   },
   {
-    "id": "island-104",
+    "id": "island-115",
+    "name": "DUCK WORK DDI + NECTAR COMBO",
+    "type": "Fete",
+    "date": "2027-02-03",
+    "startTime": "3:00pm - 4:00am",
+    "location": "Port-of-Spain",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/_UCK-WORK-DDI-NECTAR-COMBO-2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-113",
+    "name": "DUCK WORK TRINIDAD: CARNIVAL 2027 COMBO TICKETS",
+    "type": "Fete",
+    "date": "2027-02-03",
+    "startTime": "2:00pm - 10:00pm",
+    "location": "Port-of-Spain",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/_UCK-WORK-2027-COMBO",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-120",
+    "name": "Duty Free - Global Soca Cooler Cruise",
+    "type": "Boat Cruise",
+    "date": "2027-02-03",
+    "startTime": "8:00pm - 12:00am",
+    "location": "Ocean Pelican Catemaran - Hart's Cut Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/DutyfreeCruise27",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-122",
     "name": "Fete Nation: The Fun District",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1248,20 +1482,7 @@
     ]
   },
   {
-    "id": "island-102",
-    "name": "Good People Cooler Boatride 2",
-    "type": "Boat Cruise",
-    "date": "2027-02-03",
-    "startTime": "8:00pm - 12:30am",
-    "location": "Kings Wharf, San Fernando",
-    "region": "South",
-    "ticketUrl": "https://islandetickets.com/event/GoodPeopleBoatride2",
-    "tags": [
-      "islandetickets"
-    ]
-  },
-  {
-    "id": "island-100",
+    "id": "island-117",
     "name": "J'lime Trinidad Carnival 2027",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1274,20 +1495,33 @@
     ]
   },
   {
-    "id": "island-99",
+    "id": "island-116",
     "name": "NECTAR 2027- All Inclusive",
     "type": "All-Inclusive",
     "date": "2027-02-03",
     "startTime": "5:00pm - 11:00pm",
-    "location": "Trinidad",
-    "region": "North",
+    "location": "Queens Park Savannah West",
+    "region": "West",
     "ticketUrl": "https://islandetickets.com/event/nectar2027",
     "tags": [
       "islandetickets"
     ]
   },
   {
-    "id": "island-94",
+    "id": "island-118",
+    "name": "Pump 2027 Ultimate Cooler",
+    "type": "Cooler Fete",
+    "date": "2027-02-03",
+    "startTime": "7:00pm - 1:00am",
+    "location": "Rockback On The Bay",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/GLP2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-110",
     "name": "RUNAWAY",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1300,7 +1534,7 @@
     ]
   },
   {
-    "id": "island-92",
+    "id": "island-108",
     "name": "Tequila Sunrise",
     "type": "Breakfast Fete",
     "date": "2027-02-03",
@@ -1313,7 +1547,7 @@
     ]
   },
   {
-    "id": "island-96",
+    "id": "island-112",
     "name": "WE LIMING WEDNESDAY",
     "type": "Fete",
     "date": "2027-02-03",
@@ -1326,7 +1560,7 @@
     ]
   },
   {
-    "id": "island-109",
+    "id": "island-129",
     "name": "04022027 Private Carnival Cruise",
     "type": "Boat Cruise",
     "date": "2027-02-04",
@@ -1339,7 +1573,7 @@
     ]
   },
   {
-    "id": "island-106",
+    "id": "island-126",
     "name": "A.M.BEACH CLUB '27",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1352,7 +1586,7 @@
     ]
   },
   {
-    "id": "island-108",
+    "id": "island-128",
     "name": "AWOL TT 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1365,7 +1599,7 @@
     ]
   },
   {
-    "id": "island-113",
+    "id": "island-133",
     "name": "B.O.Y.C.O.T.T. 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1378,7 +1612,7 @@
     ]
   },
   {
-    "id": "island-107",
+    "id": "island-127",
     "name": "BOOZY BOAT III",
     "type": "Boat Cruise",
     "date": "2027-02-04",
@@ -1404,7 +1638,33 @@
     ]
   },
   {
-    "id": "island-116",
+    "id": "island-125",
+    "name": "Caesar's Army Festival Package",
+    "type": "Fete",
+    "date": "2027-02-04",
+    "startTime": "4:00am - 10:00pm",
+    "location": "Trinidad",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/3dayfestival",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-138",
+    "name": "Captivate Cruise",
+    "type": "Boat Cruise",
+    "date": "2027-02-04",
+    "startTime": "11:00pm - 3:00am",
+    "location": "Hart's Cut, Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/captivateTT2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-136",
     "name": "Caribbean and Foreigners Fete 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1417,7 +1677,7 @@
     ]
   },
   {
-    "id": "island-114",
+    "id": "island-134",
     "name": "FOF Carnival “A Cold World”",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1430,7 +1690,7 @@
     ]
   },
   {
-    "id": "island-110",
+    "id": "island-130",
     "name": "NUDE CARNIVAL 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1443,7 +1703,7 @@
     ]
   },
   {
-    "id": "island-112",
+    "id": "island-132",
     "name": "Pure White 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1456,7 +1716,7 @@
     ]
   },
   {
-    "id": "island-111",
+    "id": "island-131",
     "name": "SAVANNA",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1469,7 +1729,7 @@
     ]
   },
   {
-    "id": "island-115",
+    "id": "island-135",
     "name": "SOCA LOVEBOAT 2027  WONDERLAND OF THE SEA",
     "type": "Boat Cruise",
     "date": "2027-02-04",
@@ -1482,7 +1742,7 @@
     ]
   },
   {
-    "id": "island-117",
+    "id": "island-137",
     "name": "TRIBE Ignite - Olympia 2027",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1495,7 +1755,7 @@
     ]
   },
   {
-    "id": "island-105",
+    "id": "island-124",
     "name": "Tomorrow Morning",
     "type": "Fete",
     "date": "2027-02-04",
@@ -1509,6 +1769,19 @@
   },
   {
     "id": "island-123",
+    "name": "iUp 2027",
+    "type": "Fete",
+    "date": "2027-02-04",
+    "startTime": "3:00am - 9:00am",
+    "location": "Port Of Spain",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/iUp2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-144",
     "name": "Amnesia Carnival Cruise",
     "type": "Boat Cruise",
     "date": "2027-02-05",
@@ -1521,7 +1794,7 @@
     ]
   },
   {
-    "id": "island-127",
+    "id": "island-149",
     "name": "Blue Range Cooler Fete 2027",
     "type": "Cooler Fete",
     "date": "2027-02-05",
@@ -1534,7 +1807,7 @@
     ]
   },
   {
-    "id": "island-121",
+    "id": "island-142",
     "name": "Bright Colors Boatride 868 (Floral Paradise)",
     "type": "Boat Cruise",
     "date": "2027-02-05",
@@ -1547,7 +1820,33 @@
     ]
   },
   {
-    "id": "island-125",
+    "id": "island-153",
+    "name": "CODEWEEKEND (DEBIT CARD)",
+    "type": "Fete",
+    "date": "2027-02-05",
+    "startTime": "10:00pm - 2:00am",
+    "location": "TRINIDAD",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/CODEWEEKEND-DC",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-152",
+    "name": "CODEWEEKEND SEISMIC ACTIVITY (CREDIT CARD )",
+    "type": "Fete",
+    "date": "2027-02-05",
+    "startTime": "10:00pm - 2:00am",
+    "location": "TRINIDAD",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/CODEWEEKENDCR",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-146",
     "name": "D’Jab Boat",
     "type": "Boat Cruise",
     "date": "2027-02-05",
@@ -1560,7 +1859,20 @@
     ]
   },
   {
-    "id": "island-119",
+    "id": "island-154",
+    "name": "FTG & FRIENDS",
+    "type": "Fete",
+    "date": "2027-02-05",
+    "startTime": "10:00pm - 4:00am",
+    "location": "Fuzion Nightlife Cascadia",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/FTGANDFRIENDS",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-140",
     "name": "Freebird Fete 2027: The Breakfast Club",
     "type": "Breakfast Fete",
     "date": "2027-02-05",
@@ -1573,7 +1885,7 @@
     ]
   },
   {
-    "id": "island-124",
+    "id": "island-145",
     "name": "Frolic..Rhythm of our people",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1586,7 +1898,7 @@
     ]
   },
   {
-    "id": "island-126",
+    "id": "island-148",
     "name": "Hard Fete - Fete Harder!",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1599,7 +1911,7 @@
     ]
   },
   {
-    "id": "island-118",
+    "id": "island-139",
     "name": "MORNIN MORNIN",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1612,7 +1924,7 @@
     ]
   },
   {
-    "id": "island-128",
+    "id": "island-150",
     "name": "NAPS Paradise 2027- OLD TOWN",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1625,7 +1937,7 @@
     ]
   },
   {
-    "id": "island-122",
+    "id": "island-143",
     "name": "Rum and Music - Cruizin | Cooler Cruise 27 | Trinidad Carnival",
     "type": "Boat Cruise",
     "date": "2027-02-05",
@@ -1638,7 +1950,7 @@
     ]
   },
   {
-    "id": "island-129",
+    "id": "island-151",
     "name": "SOCA On The Seas",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1651,7 +1963,7 @@
     ]
   },
   {
-    "id": "island-120",
+    "id": "island-141",
     "name": "SOLÉ - Morning Mayhem",
     "type": "Fete",
     "date": "2027-02-05",
@@ -1664,7 +1976,20 @@
     ]
   },
   {
-    "id": "island-138",
+    "id": "island-147",
+    "name": "Soca on the Sea/Cooler Jam",
+    "type": "Cooler Fete",
+    "date": "2027-02-05",
+    "startTime": "7:00pm - 11:59pm",
+    "location": "Hart-Cut Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/DJ2Saint",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-163",
     "name": "Large Conventional Band FINALS - National Panorama 2027",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1677,20 +2002,20 @@
     ]
   },
   {
-    "id": "island-134",
+    "id": "island-159",
     "name": "PINKnicTT presents 'JAIPUR' The Pink City",
     "type": "Fete",
     "date": "2027-02-06",
     "startTime": "3:00pm - 10:00pm",
-    "location": "Trinidad",
-    "region": "North",
+    "location": "Queens Park Savannah West",
+    "region": "West",
     "ticketUrl": "https://islandetickets.com/event/pinknic2027",
     "tags": [
       "islandetickets"
     ]
   },
   {
-    "id": "island-135",
+    "id": "island-160",
     "name": "Privé Entertainment 7th Annual Carnival Boat Cruise - WE JAMMIN'",
     "type": "Boat Cruise",
     "date": "2027-02-06",
@@ -1703,7 +2028,7 @@
     ]
   },
   {
-    "id": "island-130",
+    "id": "island-155",
     "name": "S+D ROAD 2027 - Carnival Saturday",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1716,7 +2041,7 @@
     ]
   },
   {
-    "id": "island-132",
+    "id": "island-157",
     "name": "SKIN2SKIN TT",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1729,7 +2054,7 @@
     ]
   },
   {
-    "id": "island-131",
+    "id": "island-156",
     "name": "STRUT TRINIDAD CARNIVAL COOLER CRUISE 2027",
     "type": "Boat Cruise",
     "date": "2027-02-06",
@@ -1742,7 +2067,7 @@
     ]
   },
   {
-    "id": "island-137",
+    "id": "island-162",
     "name": "Shades of Blue 3",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1755,7 +2080,7 @@
     ]
   },
   {
-    "id": "island-133",
+    "id": "island-158",
     "name": "Soca Brainwash Music Festival 'A Pirate’s Tale'",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1768,7 +2093,7 @@
     ]
   },
   {
-    "id": "island-136",
+    "id": "island-161",
     "name": "WESTMOORINGS FETE BY D SEA 2027",
     "type": "Fete",
     "date": "2027-02-06",
@@ -1781,7 +2106,7 @@
     ]
   },
   {
-    "id": "island-146",
+    "id": "island-172",
     "name": "Botanica - Garden Glamishness",
     "type": "Fete",
     "date": "2027-02-07",
@@ -1820,7 +2145,7 @@
     ]
   },
   {
-    "id": "island-142",
+    "id": "island-167",
     "name": "D'Original Vale Breakfast Party 2027",
     "type": "Breakfast Fete",
     "date": "2027-02-07",
@@ -1833,7 +2158,7 @@
     ]
   },
   {
-    "id": "island-141",
+    "id": "island-166",
     "name": "Island Rise 2026",
     "type": "Fete",
     "date": "2027-02-07",
@@ -1846,7 +2171,7 @@
     ]
   },
   {
-    "id": "island-147",
+    "id": "island-173",
     "name": "M.C. Boat Experience T&T 2027",
     "type": "Boat Cruise",
     "date": "2027-02-07",
@@ -1859,7 +2184,7 @@
     ]
   },
   {
-    "id": "island-139",
+    "id": "island-164",
     "name": "MIAMI BEACH BLUE",
     "type": "Fete",
     "date": "2027-02-07",
@@ -1872,7 +2197,7 @@
     ]
   },
   {
-    "id": "island-140",
+    "id": "island-165",
     "name": "Midnight Mas Jouvert: The Legends",
     "type": "J'ouvert",
     "date": "2027-02-07",
@@ -1885,7 +2210,7 @@
     ]
   },
   {
-    "id": "island-143",
+    "id": "island-168",
     "name": "NAKED BREAKFAST CRUISE TT",
     "type": "Boat Cruise",
     "date": "2027-02-07",
@@ -1898,7 +2223,7 @@
     ]
   },
   {
-    "id": "island-144",
+    "id": "island-169",
     "name": "SHADES NOSTALGIA 2027",
     "type": "Fete",
     "date": "2027-02-07",
@@ -1911,7 +2236,33 @@
     ]
   },
   {
-    "id": "island-149",
+    "id": "island-176",
+    "name": "SOCA with HOBA - SOCA SANCTUARY",
+    "type": "Fete",
+    "date": "2027-02-07",
+    "startTime": "4:00pm - 10:00pm",
+    "location": "Centre of Excellence",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/HOBA",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-177",
+    "name": "SOLEIL All Inclusive 2027",
+    "type": "All-Inclusive",
+    "date": "2027-02-07",
+    "startTime": "5:00pm - 11:00pm",
+    "location": "Hilton Trinidad, Poolside",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Soleil-2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-175",
     "name": "Soca Brunch 2027",
     "type": "Breakfast Fete",
     "date": "2027-02-07",
@@ -1924,7 +2275,20 @@
     ]
   },
   {
-    "id": "island-148",
+    "id": "island-170",
+    "name": "Soca Omelette",
+    "type": "Fete",
+    "date": "2027-02-07",
+    "startTime": "7:00am - 3:00pm",
+    "location": "Mahaica Sports Complex, Point Fortin",
+    "region": "South",
+    "ticketUrl": "https://islandetickets.com/event/SocaOmelette2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-174",
     "name": "Soca Refuel Cooler Party",
     "type": "Cooler Fete",
     "date": "2027-02-07",
@@ -1937,7 +2301,7 @@
     ]
   },
   {
-    "id": "island-145",
+    "id": "island-171",
     "name": "TROPIC - Hot Sun + Rum",
     "type": "Fete",
     "date": "2027-02-07",
@@ -1950,7 +2314,7 @@
     ]
   },
   {
-    "id": "island-163",
+    "id": "island-193",
     "name": "Blow Mano Blow Carnival 2027 - To Birdie With Love",
     "type": "Fete",
     "date": "2027-02-08",
@@ -1963,7 +2327,20 @@
     ]
   },
   {
-    "id": "island-152",
+    "id": "island-189",
+    "name": "CANDYLAND JOUVERT - RIO FESTIVAL: DUTTY IN BRAZIL",
+    "type": "J'ouvert",
+    "date": "2027-02-08",
+    "startTime": "3:00am - 10:00am",
+    "location": "Woodbrook, Port of Spain",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/CandylandRioFestival",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-180",
     "name": "DESIGNED BY MARLON SMART | DIABLO ROUGE | JOUVERTT | 2027",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -1976,7 +2353,7 @@
     ]
   },
   {
-    "id": "island-153",
+    "id": "island-181",
     "name": "Dirty Medics x Wild Stripes 2027",
     "type": "Fete",
     "date": "2027-02-08",
@@ -1989,7 +2366,7 @@
     ]
   },
   {
-    "id": "island-161",
+    "id": "island-191",
     "name": "Elemental Jewels",
     "type": "Fete",
     "date": "2027-02-08",
@@ -2002,7 +2379,7 @@
     ]
   },
   {
-    "id": "island-155",
+    "id": "island-183",
     "name": "Enter the Wild- ROD Kingdom J’ouvert 2027 (in collaboration with Dirty Medics Carnival)",
     "type": "Fete",
     "date": "2027-02-08",
@@ -2015,7 +2392,7 @@
     ]
   },
   {
-    "id": "island-150",
+    "id": "island-178",
     "name": "GRRL NATION JOUVERT",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2028,7 +2405,7 @@
     ]
   },
   {
-    "id": "island-151",
+    "id": "island-179",
     "name": "JABB - TRINIDAD JOUVERT 2027",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2041,20 +2418,20 @@
     ]
   },
   {
-    "id": "island-160",
-    "name": "JUNGLE FEVER J'OUVERT 2027 - PINKY & THE PAINT",
+    "id": "island-188",
+    "name": "JUNGLE FEVER J'ouvert 2027 - PINKY & THE PAINT",
     "type": "J'ouvert",
     "date": "2027-02-08",
-    "startTime": "4:00am - 10:00am",
+    "startTime": "3:00am - 8:00am",
     "location": "St.Clair",
     "region": "North",
-    "ticketUrl": "https://islandetickets.com/event/JungleFeverPINKYTHEPAINT",
+    "ticketUrl": "https://islandetickets.com/event/JungleFeverPINKYandTHEPAINT",
     "tags": [
       "islandetickets"
     ]
   },
   {
-    "id": "island-156",
+    "id": "island-184",
     "name": "JabJouverTT | THE RISING",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2067,7 +2444,7 @@
     ]
   },
   {
-    "id": "island-159",
+    "id": "island-187",
     "name": "LIME J'ouvert 2027 - RELEASE",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2080,7 +2457,7 @@
     ]
   },
   {
-    "id": "island-157",
+    "id": "island-185",
     "name": "NVus J'ouvert | Wicked Jab",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2093,7 +2470,7 @@
     ]
   },
   {
-    "id": "island-158",
+    "id": "island-186",
     "name": "Rebelź J'ouvert: T☣️XIC",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2106,7 +2483,7 @@
     ]
   },
   {
-    "id": "island-154",
+    "id": "island-182",
     "name": "Rebelź Jouvert",
     "type": "J'ouvert",
     "date": "2027-02-08",
@@ -2119,7 +2496,20 @@
     ]
   },
   {
-    "id": "island-162",
+    "id": "island-190",
+    "name": "TAMBOO BAMBOO FEEL DE RIDDIM",
+    "type": "Fete",
+    "date": "2027-02-08",
+    "startTime": "4:00am - 10:00am",
+    "location": "Chaguanas, Trinidad and Tobago",
+    "region": "Central",
+    "ticketUrl": "https://islandetickets.com/event/JJ2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-192",
     "name": "Trinidad Carnival 2027 w/Treasures Mas",
     "type": "Fete",
     "date": "2027-02-08",
@@ -2132,7 +2522,7 @@
     ]
   },
   {
-    "id": "island-164",
+    "id": "island-194",
     "name": "CURVEZ TRINIDAD DDI",
     "type": "Fete",
     "date": "2027-02-10",
@@ -2145,7 +2535,7 @@
     ]
   },
   {
-    "id": "island-169",
+    "id": "island-200",
     "name": "I Love R&B Wednesdays",
     "type": "Fete",
     "date": "2027-02-10",
@@ -2158,7 +2548,7 @@
     ]
   },
   {
-    "id": "island-167",
+    "id": "island-197",
     "name": "Kool Down",
     "type": "Fete",
     "date": "2027-02-10",
@@ -2171,7 +2561,20 @@
     ]
   },
   {
-    "id": "island-166",
+    "id": "island-201",
+    "name": "MOMENTUM TT",
+    "type": "Fete",
+    "date": "2027-02-10",
+    "startTime": "9:00pm - 4:00am",
+    "location": "TBA",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Momentumtt",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-196",
     "name": "Pink Pineapple",
     "type": "Fete",
     "date": "2027-02-10",
@@ -2184,7 +2587,7 @@
     ]
   },
   {
-    "id": "island-168",
+    "id": "island-199",
     "name": "SUAVÉ Heart of Love",
     "type": "Fete",
     "date": "2027-02-10",
@@ -2197,7 +2600,20 @@
     ]
   },
   {
-    "id": "island-165",
+    "id": "island-198",
+    "name": "Tobago's Premier Post-Carnival Prekend 'PASS' 27",
+    "type": "Fete",
+    "date": "2027-02-10",
+    "startTime": "5:00pm - 5:00pm",
+    "location": "Tobago",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/hobeventspreweekendpass",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-195",
     "name": "YACHTS - The Ultimate DDI Carnival Cool Down '27",
     "type": "Boat Cruise",
     "date": "2027-02-10",
@@ -2210,7 +2626,20 @@
     ]
   },
   {
-    "id": "island-170",
+    "id": "island-204",
+    "name": "BOUGIE BEACH 2027",
+    "type": "Fete",
+    "date": "2027-02-11",
+    "startTime": "8:00pm - 2:00am",
+    "location": "Pigeon Point Tobago",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/BougiebeachRNBtobago2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-203",
     "name": "Champions On Deck",
     "type": "Fete",
     "date": "2027-02-11",
@@ -2223,7 +2652,46 @@
     ]
   },
   {
-    "id": "island-171",
+    "id": "island-202",
+    "name": "UNTAMED SANITY 2027 - 'Boatride Brunch' Golden 5",
+    "type": "Boat Cruise",
+    "date": "2027-02-11",
+    "startTime": "10:00am - 2:00pm",
+    "location": "Buccoo Jetty",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/Untamedsanity5yearsanniversary",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-205",
+    "name": "Untamed Beach 2027 - Drinks Inclusive",
+    "type": "All-Inclusive",
+    "date": "2027-02-12",
+    "startTime": "12:00pm - 4:00pm",
+    "location": "Pigeon Point Tobago",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/untamedbeach27",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-207",
+    "name": "Carnival Beach 2027 - The Exotic Island",
+    "type": "Fete",
+    "date": "2027-02-13",
+    "startTime": "11:00am - 5:00pm",
+    "location": "Pigeon Point Tobago",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/carnivalbeach2027",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-208",
     "name": "Carnival Lagniappe - 2027 Champs",
     "type": "Fete",
     "date": "2027-02-13",
@@ -2236,7 +2704,20 @@
     ]
   },
   {
-    "id": "island-172",
+    "id": "island-206",
+    "name": "RUKUS \"The Last Jouvert\"",
+    "type": "J'ouvert",
+    "date": "2027-02-13",
+    "startTime": "2:00am - 8:00am",
+    "location": "Port of Spain, Trinidad",
+    "region": "North",
+    "ticketUrl": "https://islandetickets.com/event/ruckus",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-209",
     "name": "LOVE AND COOLERS",
     "type": "Cooler Fete",
     "date": "2027-02-14",
@@ -2249,7 +2730,20 @@
     ]
   },
   {
-    "id": "island-174",
+    "id": "island-210",
+    "name": "LOVE on the Water",
+    "type": "Fete",
+    "date": "2027-02-19",
+    "startTime": "8:00pm - 12:00am",
+    "location": "Ocean Pelican - Hart's Cut, Chaguaramas",
+    "region": "West",
+    "ticketUrl": "https://islandetickets.com/event/loveonthewater",
+    "tags": [
+      "islandetickets"
+    ]
+  },
+  {
+    "id": "island-212",
     "name": "Chinese New Year Spring Festival Temple Fair 2027",
     "type": "Fete",
     "date": "2027-02-20",
@@ -2262,7 +2756,7 @@
     ]
   },
   {
-    "id": "island-173",
+    "id": "island-211",
     "name": "Galentine’s & Glow",
     "type": "Fete",
     "date": "2027-02-20",
@@ -2275,7 +2769,7 @@
     ]
   },
   {
-    "id": "island-175",
+    "id": "island-213",
     "name": "L’eau Michel Mud Volcano & Beach Hike",
     "type": "Fete",
     "date": "2027-02-21",
@@ -2288,7 +2782,7 @@
     ]
   },
   {
-    "id": "island-176",
+    "id": "island-214",
     "name": "Anxiety The Boat Ride (The Post-Carnival Cool Event)",
     "type": "Boat Cruise",
     "date": "2027-02-27",
@@ -2301,7 +2795,7 @@
     ]
   },
   {
-    "id": "island-177",
+    "id": "island-215",
     "name": "A Taste of Manzanilla & Mayaro Tour",
     "type": "Fete",
     "date": "2027-02-28",
@@ -2314,7 +2808,7 @@
     ]
   },
   {
-    "id": "island-178",
+    "id": "island-216",
     "name": "C&j present  GOOD VIBES BUS EXCURSIONS",
     "type": "Fete",
     "date": "2027-02-28",
